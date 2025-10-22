@@ -1,0 +1,255 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/dist/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <header class="bg-black  py-6 md:py-10 text-gray-600 ">
+    <div class=" flex items-center justify-between space-x-8 lg:space-x-16">
+      <!--logo-->
+         <a href="#" class=" pl-4  md:pl-0 text-4xl   lg:text-6xl font-bold text-transparent bg-gradient-to-r  bg-clip-text from-red-700 to bg-gray-600">GEGA</a>
+         <div class="block md:hidden">
+          <div class="space-y-1 cursor-pointer pr-4 ">
+            <div class="bg-gray-500 w-8 h-1 rounded-full"></div>
+            <div class="bg-gray-500 w-8 h-1 rounded-full"></div>
+            <div class="bg-gray-500 w-8 h-1 rounded-full"></div>
+          </div>
+         </div>
+         
+         
+         
+         
+         <!--navigation-->
+         <nav class=" hidden md:flex justify-between  flex-1 uppercase">
+          <!--menu-->
+          <div class="flex items-center  lg:text-lg space-x-4 lg:space-x-8">
+               <a href="#" class="hover:text-yellow-300 transition duration-400">movies</a>
+               <a href="#" class="hover:text-yellow-300 transition duration-400">blogs</a>
+               <a href="#" class="hover:text-yellow-300 transition duration-400">celebrities</a>
+               <a href="#" class="hover:text-yellow-300 transition duration-400">news</a>
+               <a href="#" class="hover:text-yellow-300 transition duration-400">about</a>     
+          </div> 
+          <!--login-->
+          <div class="flex items-center space-x-4 lg:space-x-8">
+         <form >
+          <div class="border-r px-4 mx-4 py-1  border-red-700">
+              <input type="text" class="  bg-transparent border-b border-red-700 focus:outline-none w-24 lg:w-44 duration-500">
+              <button  ><i class="fas fa-search"></i></button>
+          </div>
+         </form>
+         <div class="flex items-center  space-x-4 lg:space-x-8 text-lg">
+          <a href="" class="hover:text-gray-400 transition duration-500">login</a>
+          <a href="" class="bg-red-700  px-3  py-1 hover:bg-rose-600 hover:text-gray-400 cursor-pointer transition duration-500 whitespace-nowrap">Sign up</a>
+         </div>
+          </div>
+          
+          
+          
+         </nav>
+    </div>
+
+  </header>
+  
+   <section class="h-64 md:h-96 lg:h-128 group relative">
+    <img src="./image/batman.jpg" alt="Main Image " class="h-full w-full object-cover">
+    <div class="absolute bottom-0 w-full  bg-gradient-to-b from-transparent to-black">
+   <div class="container pl-10 lg:pl-0">
+            <h3 class="text-amber-300 tracking-wider group-hover:mb-1 duration-500">Action,Drama,Thriller</h3>
+            <h1 class="text-6xl text-gray-400 group-hover:mb-1 duration-500">The Dark Knight</h1>
+            <p class="text-gray-400 group-hover:mb-2 duration-500 text-sm lg:text-base w-3/4 lg:w-2/3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ea laborum tenetur
+               impedit pariatur culpa nulla delectus dolorum temporibus voluptatibus ipsam.</p>
+               <div class="flex space-x-8 opacity-0 group-hover:opacity-100 group-hover:mb-10 lg:group-hover:mb-20 duration-1000">
+                      <div class="flex space-x-2 items-center cursor-pointer">
+                        <a href="#" class="text-gray-400 uppercase lg:text-lg hover:text-red-700 duration-500">Wacth Trailer</a>
+                        <div class=" flex h-6 w-6  rounded-full text-center  items-center justify-center bg-red-700  text-gray-400 ">
+                          <i class="fas fa-play"></i>
+                        </div>
+                       
+
+                      <div class="flex space-x-2 items-center cursor-pointer">
+                        <a href="#" class="text-gray-400 uppercase lg:text-lg hover:text-red-700 duration-500">Full synposis</a>
+                        <div class=" flex h-8 w-8  rounded-full text-center  items-center justify-center bg-red-700  text-gray-400 ">
+                          <i class="fas fa-arrow-right"></i>
+                        </div>
+                      </div>
+               </div>
+   </div > 
+    </div>
+   </section>
+ <section class="py-24 bg-black">
+    <!--movies content--> 
+    <div class="container   flex flex-col  lg:flex-row lg:space-x-16 space-y-4 lg:space-y-0">
+      <div class="basis-2/3">
+        <div class="flex space-x-2 divide-x  divide-[hsl(0_0%_100%/.2)]   mb-8 pl-10 lg:pl-0">
+          <h2 class="text-red-700"><a href="#">Latest</a></h2>
+          <h2 class="text-gray-400 pl-2 hover:text-red-700 duration-500"><a href="#">Popular</a></h2>
+          <h2 class="text-gray-400 pl-2 hover:text-red-700 duration-500"><a href="#">Best</a></h2>
+        </div>
+        <div class="flex flex-wrap ">
+          <div class="group relative overflow-hidden ">
+             <img src="./image/mv1.jpg" class="group-hover:scale-110 group-hover:opacity-50 duration-500">
+               <div class="absolute px-6 bottom-8 ">
+                <h3 class="text-gray-400 group-hover:text-amber-300 group-hover:mb-2 duration-500">Oblivion</h3>
+                <p class="text-xs opacity-0 group-hover:opacity-100 group-hover:mb-10 duration-500 text-gray-400">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Esse, doloremque.</p>
+               <div class="flex absolute space-x-8 text-gray-400 opacity-0 -bottom-2 group-hover:bottom-2 group-hover:opacity-100 duration-500">
+                <a href="#" class="hover:text-red-700  duration-300"><i class="fa-solid fa-play"></i></a>
+                <a href="#" class="hover:text-red-700 duration-300"><i class="fa-solid fa-arrow-right"></i></a>
+               </div>
+               
+              </div>
+             
+               
+            </div>
+        
+         <div class="group relative overflow-hidden  ">
+             <img src="./image/mv2.jpg" class="group-hover:scale-110 group-hover:opacity-50 duration-500">
+               <div class="absolute px-6 bottom-8 ">
+                <h3 class="text-gray-400 group-hover:text-amber-300 group-hover:mb-2 duration-500">Oblivion</h3>
+                <p class="text-xs opacity-0 group-hover:opacity-100 group-hover:mb-10 duration-500 text-gray-400">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Esse, doloremque.</p>
+               <div class="flex absolute space-x-8 text-gray-400 opacity-0 -bottom-2 group-hover:bottom-2 group-hover:opacity-100 duration-500">
+                <a href="#" class="hover:text-red-700  duration-300"><i class="fa-solid fa-play"></i></a>
+                <a href="#" class="hover:text-red-700 duration-300"><i class="fa-solid fa-arrow-right"></i></a>
+               </div>
+            
+               
+              </div>
+             
+               
+            </div>
+                 <div class="group relative overflow-hidden  ">
+             <img src="./image/mv3.jpg" class="group-hover:scale-110 group-hover:opacity-50 duration-500">
+               <div class="absolute px-6 bottom-8 ">
+                <h3 class="text-gray-400 group-hover:text-amber-300 group-hover:mb-2 duration-500">Oblivion</h3>
+                <p class="text-xs opacity-0 group-hover:opacity-100 group-hover:mb-10 duration-500 text-gray-400">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Esse, doloremque.</p>
+               <div class="flex absolute space-x-8 text-gray-400 opacity-0 -bottom-2 group-hover:bottom-2 group-hover:opacity-100 duration-500">
+                <a href="#" class="hover:text-red-700  duration-300"><i class="fa-solid fa-play"></i></a>
+                <a href="#" class="hover:text-red-700 duration-300"><i class="fa-solid fa-arrow-right"></i></a>
+               </div>
+               
+              </div>
+             
+               
+            </div>
+              <div class="group relative overflow-hidden  ">
+             <img src="./image/mv4.jpg" class="group-hover:scale-110 group-hover:opacity-50 duration-500">
+               <div class="absolute px-6 bottom-8 ">
+                <h3 class="text-gray-400 group-hover:text-amber-300 group-hover:mb-2 duration-500">Oblivion</h3>
+                <p class="text-xs opacity-0 group-hover:opacity-100 group-hover:mb-10 duration-500 text-gray-400">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Esse, doloremque.</p>
+               <div class="flex absolute space-x-8 text-gray-400 opacity-0 -bottom-2 group-hover:bottom-2 group-hover:opacity-100 duration-500">
+                <a href="#" class="hover:text-red-700  duration-300"><i class="fa-solid fa-play"></i></a>
+                <a href="#" class="hover:text-red-700 duration-300"><i class="fa-solid fa-arrow-right"></i></a>
+               </div>
+               
+              </div>
+             
+               
+            </div>
+              <div class="group relative overflow-hidden  ">
+             <img src="./image/mv5.jpg" class="group-hover:scale-110 group-hover:opacity-50 duration-500">
+               <div class="absolute px-6 bottom-8 ">
+                <h3 class="text-gray-400 group-hover:text-amber-300 group-hover:mb-2 duration-500">Oblivion</h3>
+                <p class="text-xs opacity-0 group-hover:opacity-100 group-hover:mb-10 duration-500 text-gray-400">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Esse, doloremque.</p>
+               <div class="flex absolute space-x-8 text-gray-400 opacity-0 -bottom-2 group-hover:bottom-2 group-hover:opacity-100 duration-500">
+                <a href="#" class="hover:text-red-700  duration-300"><i class="fa-solid fa-play"></i></a>
+                <a href="#" class="hover:text-red-700 duration-300"><i class="fa-solid fa-arrow-right"></i></a>
+               </div>
+               
+              </div>
+             
+               
+            </div>
+              <div class="group relative overflow-hidden  ">
+             <img src="./image/mv6.jpg" class="group-hover:scale-110 group-hover:opacity-50 duration-500">
+               <div class="absolute px-6 bottom-8 ">
+                <h3 class="text-gray-400 group-hover:text-amber-300 group-hover:mb-2 duration-500">Oblivion</h3>
+                <p class="text-xs opacity-0 group-hover:opacity-100 group-hover:mb-10 duration-500 text-gray-400">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Esse, doloremque.</p>
+               <div class="flex absolute space-x-8 text-gray-400 opacity-0 -bottom-2 group-hover:bottom-2 group-hover:opacity-100 duration-500">
+                <a href="#" class="hover:text-red-700  duration-300"><i class="fa-solid fa-play"></i></a>
+                <a href="#" class="hover:text-red-700 duration-300"><i class="fa-solid fa-arrow-right"></i></a>
+               </div>
+               
+              </div>
+             
+               
+            </div>
+            </div>
+      
+          </div>
+      <div class="basis-1/3">
+        <h2 class="text-gray-400 mb-8">Hot News</h2>
+        <div class="flex flex-row lg:flex-col  lg:h-full lg:pb-16 justify-start  lg:justify-between flex-wrap lg:flex-nowrap space-y-4">
+          <!--new container-->
+          <div class="flex  items-center group basis-3/4 md:basis-1/2">
+            <div class="basis-1/3 h-full">
+              <img src="./image/new1.jpg" class="h-full w-full object-cover" alt="">
+            </div>
+            <div class="pl-8 basis-2/3 text-gray-400 group-hover:text-yellow-400 group-hover:cursor-pointer duration-500">
+              <p class="text-sm">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quisquam, reiciendis?</p>
+              <p class="text-xs tracking-tighter mt-2 font-bold font-mont ">ON NOM 01 2022</p>
+            </div>
+          </div>
+                <div class="flex items-center group basis-3/4 md:basis-1/2">
+            <div class="basis-1/3 h-full">
+              <img src="./image/new2.jpg" class="h-full w-full object-cover" alt="">
+            </div>
+            <div class="pl-8 basis-2/3 text-gray-400 group-hover:text-yellow-400 group-hover:cursor-pointer duration-500">
+              <p class="text-sm">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quisquam, reiciendis?</p>
+              <p class="text-xs tracking-tighter mt-2 font-bold font-mont ">ON NOM 01 2022</p>
+            </div>
+          </div>
+                <div class="flex items-center group basis-3/4 md:basis-1/2">
+            <div class="basis-1/3 h-full">
+              <img src="./image/new3.jpg" class="h-full w-full object-cover" alt="">
+            </div>
+            <div class="pl-8 basis-2/3 text-gray-400 group-hover:text-yellow-400 group-hover:cursor-pointer duration-500">
+              <p class="text-sm">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quisquam, reiciendis?</p>
+              <p class="text-xs tracking-tighter mt-2 font-bold font-mont ">ON NOM 01 2022</p>
+            </div>
+          </div>
+                <div class="flex items-center group basis-3/4 md:basis-1/2">
+            <div class="basis-1/3 h-full">
+              <img src="./image/new4.jpg" class="h-full w-full object-cover" alt="">
+            </div>
+            <div class="pl-8 basis-2/3 text-gray-400 group-hover:text-yellow-400 group-hover:cursor-pointer duration-500">
+              <p class="text-sm">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quisquam, reiciendis?</p>
+              <p class="text-xs tracking-tighter mt-2 font-bold font-mont ">ON NOM 01 2022</p>
+            </div>
+          </div>
+                <div class="flex items-center group basis-3/4 md:basis-1/2 md:hidden lg:flex">
+            <div class="basis-1/3 h-full ">
+              <img src="./image/new5.jpg" class="h-full w-full object-cover" alt="">
+            </div>
+            <div class="pl-8 basis-2/3 text-gray-400 group-hover:text-yellow-400 group-hover:cursor-pointer duration-500">
+              <p class="text-sm">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quisquam, reiciendis?</p>
+              <p class="text-xs tracking-tighter mt-2 font-bold font-mont ">ON NOM 01 2022</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+ </section>
+  <section class="bg-white">
+  <div class="container flex items-center justify-center relative">
+    <div class="basis-1/2">
+      <img src="" alt="">
+       </div>
+      
+<div class="basis-1/2">
+          
+
+
+        </div>
+
+    
+  </div>
+  </section>
+</body>
+  
+          
+         
+  
+</html>

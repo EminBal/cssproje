@@ -1,0 +1,34 @@
+
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Linear+B&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+DE+Grund+Guides&display=swap');
+
+
+
+@import "tailwindcss";
+@import "tailwindcss" layer(utilities);
+
+@theme{
+
+    --font-mont: "Noto Sans Linear B", sans-serif;
+   
+    --container-center: true;
+    --container-lg: 740px;
+    --container-xl: 1140px;
+    --container-2xl: 1140px;
+    --h-128: 32rem;
+    --color-divider: rgb(107 114 128 / 0.5);
+     
+}
+@layer base{
+    body{
+        font-family: var(--font-mont);
+    }
+  h1,h2,h3,h4,h5,h6{
+    @apply uppercase;
+  }
+  h2{
+    @apply text-2xl tracking-wider
+  }
+    
+    
+}
+
